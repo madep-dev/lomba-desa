@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+            href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css"
+            rel="stylesheet"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body class="antialiased bg-gray-100 font-[Inter]">
+        <div class="container mx-auto px-3 space-y-5 py-5">
+            <div
+                class="bg-white rounded-xl w-full md:max-w-md lg:max-w-lg p-4 shadow-xs mx-auto"
+            >
+                <div class="flex flex-wrap items-center justify-between">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <div>
+                            <img
+                                src="./src/img/logo.png"
+                                alt="Logo"
+                                class="h-10 sm:h-40"
+                            />
+                        </div>
+                        <div>
+                            <p
+                                class="text-lg sm:text-2xl text-gray-800 font-bold"
+                            >
+                                Lomba Desa tahun 2026
+                            </p>
+                            <p class="text-sm text-gray-500 font-medium">
+                                Dinpermades - Kabupaten Brebes
+                            </p>
+                        </div>
+                    </div>
+                    <div class="hidden sm:block">
+                        <img
+                            src="./src/img/brebes-beres.png"
+                            alt="Logo"
+                            class="h-10 sm:h-40"
+                        />
+                    </div>
+                </div>
+            </div>
+            <form action="" class="space-y-5">
+                <div
+                    class="bg-white rounded-xl w-full md:max-w-md lg:max-w-lg p-4 md:p-5 shadow-xs mx-auto"
+                >
+                    <h5 class="text-lg sm:text-xl font-bold text-gray-800 mb-3">
+                        Identitas Desa & Penilai
+                    </h5>
+
+                    <div class="flex flex-wrap gap-4 md:gap-12">
+                        <div class="w-full max-w-sm space-y-4">
+                            <div>
+                                <label
+                                    for="desa"
+                                    class="block mb-2 text-sm font-medium text-gray-900"
+                                    >Desa</label
+                                >
+                                <input
+                                    type="text"
+                                    id="desa"
+                                    placeholder="Contoh: Sengon"
+                                    class="block w-full p-2 text-gray-900 border border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 focus:border-blue-500"
+                                />
+                            </div>
+                            <div>
+                                <label
+                                    for="kecamatan"
+                                    class="block mb-2 text-sm font-medium text-gray-900"
+                                    >Kecamatan</label
+                                >
+                                <input
+                                    type="text"
+                                    id="kecamatan"
+                                    placeholder="Contoh: Tanjung"
+                                    class="block w-full p-2 text-gray-900 border border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 focus:border-blue-500"
+                                />
+                            </div>
+                        </div>
+                        <div class="w-full max-w-sm space-y-4">
+                            <div>
+                                <label
+                                    for="penilai"
+                                    class="block mb-2 text-sm font-medium text-gray-900"
+                                    >Penilai</label
+                                >
+                                <input
+                                    type="text"
+                                    id="penilai"
+                                    placeholder="Contoh: Budi Santoso"
+                                    class="block w-full p-2 text-gray-900 border border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 focus:border-blue-500"
+                                />
+                            </div>
+                            <div>
+                                <label
+                                    for="instansi"
+                                    class="block mb-2 text-sm font-medium text-gray-900"
+                                    >Instansi</label
+                                >
+                                <input
+                                    type="text"
+                                    id="instansi"
+                                    placeholder="Contoh: Baperida"
+                                    class="block w-full p-2 text-gray-900 border border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 focus:border-blue-500"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="bg-white rounded-xl w-full md:max-w-md lg:max-w-lg p-4 md:p-5 shadow-xs mx-auto"
+                >
+                    <h5 class="text-lg sm:text-xl font-bold text-gray-800 mb-3">
+                        Indikator Penilaian
+                    </h5>
+                    <div class="md:flex">
+                        <!-- SIDEBAR -->
+                        <ul
+                            class="flex-column space-y-4 text-sm font-medium text-gray-700 md:me-4 mb-4 md:mb-0"
+                            id="sidebar-tab"
+                            data-tabs-toggle="#sidebar-tab-content"
+                            role="tablist"
+                        >
+                            <li role="presentation">
+                                <button
+                                    class="inline-flex items-center px-4 py-3 rounded-lg w-full data-[active=true]:bg-blue-700 data-[active=true]:text-white transition duration-200"
+                                    id="orbitasi-tab"
+                                    data-tabs-target="#orbitasi"
+                                    type="button"
+                                    role="tab"
+                                >
+                                    Orbitasi
+                                </button>
+                            </li>
+
+                            <li role="presentation">
+                                <button
+                                    class="inline-flex items-center px-4 py-3 rounded-lg w-full data-[active=true]:bg-blue-700 data-[active=true]:text-white transition duration-200"
+                                    id="pemerintahan-tab"
+                                    data-tabs-target="#pemerintahan"
+                                    type="button"
+                                    role="tab"
+                                >
+                                    Pemerintahan
+                                </button>
+                            </li>
+
+                            <li role="presentation">
+                                <button
+                                    class="inline-flex items-center px-4 py-3 rounded-lg w-full data-[active=true]:bg-blue-700 data-[active=true]:text-white transition duration-200"
+                                    id="penduduk-tab"
+                                    data-tabs-target="#penduduk"
+                                    type="button"
+                                    role="tab"
+                                >
+                                    Penduduk
+                                </button>
+                            </li>
+
+                            <li role="presentation">
+                                <button
+                                    class="inline-flex items-center px-4 py-3 rounded-lg w-full data-[active=true]:bg-blue-700 data-[active=true]:text-white transition duration-200"
+                                    id="pendidikan-tab"
+                                    data-tabs-target="#pendidikan"
+                                    type="button"
+                                    role="tab"
+                                >
+                                    Pendidikan
+                                </button>
+                            </li>
+
+                            <li role="presentation">
+                                <button
+                                    class="inline-flex items-center px-4 py-3 rounded-lg w-full data-[active=true]:bg-blue-700 data-[active=true]:text-white transition duration-200"
+                                    id="kesehatan-tab"
+                                    data-tabs-target="#kesehatan"
+                                    type="button"
+                                    role="tab"
+                                >
+                                    Kesehatan Masyarakat
+                                </button>
+                            </li>
+
+                            <li role="presentation">
+                                <button
+                                    class="inline-flex items-center px-4 py-3 rounded-lg w-full data-[active=true]:bg-blue-700 data-[active=true]:text-white transition duration-200"
+                                    id="keamanan-tab"
+                                    data-tabs-target="#keamanan"
+                                    type="button"
+                                    role="tab"
+                                >
+                                    Keamanan dan Ketertiban
+                                </button>
+                            </li>
+
+                            <li role="presentation">
+                                <button
+                                    class="inline-flex items-center px-4 py-3 rounded-lg w-full data-[active=true]:bg-blue-700 data-[active=true]:text-white transition duration-200"
+                                    id="partisipasi-tab"
+                                    data-tabs-target="#partisipasi"
+                                    type="button"
+                                    role="tab"
+                                >
+                                    Partisipasi Masyarakat
+                                </button>
+                            </li>
+
+                            <li role="presentation">
+                                <button
+                                    class="inline-flex items-center px-4 py-3 rounded-lg w-full data-[active=true]:bg-blue-700 data-[active=true]:text-white transition duration-200"
+                                    id="lembaga-tab"
+                                    data-tabs-target="#lembaga"
+                                    type="button"
+                                    role="tab"
+                                >
+                                    Lembaga Kemasyarakatan
+                                </button>
+                            </li>
+
+                            <li role="presentation">
+                                <button
+                                    class="inline-flex text-left items-center px-4 py-3 rounded-lg w-full data-[active=true]:bg-blue-700 data-[active=true]:text-white transition duration-200"
+                                    id="pemberdayaan-tab"
+                                    data-tabs-target="#pemberdayaan"
+                                    type="button"
+                                    role="tab"
+                                >
+                                    Pemberdayaan dan Kesejahteraan Keluarga
+                                </button>
+                            </li>
+                        </ul>
+
+                        <!-- CONTENT -->
+                        <div id="sidebar-tab-content" class="w-full">
+                            <div
+                                class="p-6 bg-gray-50 rounded-lg"
+                                id="orbitasi"
+                                role="tabpanel"
+                            >
+                                <h3 class="text-lg font-bold mb-2">Orbitasi</h3>
+                                <input
+                                    type="hidden"
+                                    value="Orbitasi"
+                                    name="indikator-1"
+                                />
+                                <div
+                                    class="grid grid-cols-1 md:grid-cols-2 gap-12"
+                                >
+                                    <div>
+                                        <label
+                                            for="1-1"
+                                            class="block mb-2 text-sm font-medium text-gray-900"
+                                            >Desa atau sebutan lain</label
+                                        >
+                                        <select
+                                            id="1-1"
+                                            class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                                        >
+                                            <option selected disabled>
+                                                Pilih ...
+                                            </option>
+                                            <option value="1">>6 jam</option>
+                                            <option value="2">5 - 6 jam</option>
+                                            <option value="3">3 - 4 jam</option>
+                                            <option value="4">1 - 2 jam</option>
+                                            <option value="5">< 1 jam</option>
+                                            <option value="1">
+                                                Ada di pusat kecamatan
+                                            </option>
+                                        </select>
+                                        <input
+                                            type="hidden"
+                                            value="Desa atau sebutan lain"
+                                            name="subIndikator-1.1"
+                                        />
+                                    </div>
+                                    <div>
+                                        <label
+                                            for="1-2"
+                                            class="block mb-2 text-sm font-medium text-gray-900"
+                                            >Kelurahan</label
+                                        >
+                                        <select
+                                            id="1-2"
+                                            class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                                        >
+                                            <option selected disabled>
+                                                Pilih ...
+                                            </option>
+                                            <option value="1">
+                                                Bantaran sungai
+                                            </option>
+                                            <option value="2">
+                                                Rawan banjir (tapi bukan
+                                                bantaran sungai)
+                                            </option>
+                                            <option value="3">
+                                                Bebas banjir
+                                            </option>
+                                        </select>
+                                        <input
+                                            type="hidden"
+                                            value="Kelurahan"
+                                            name="subIndikator-1.2"
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div
+                                class="hidden p-6 bg-gray-50 rounded-lg"
+                                id="pemerintahan"
+                                role="tabpanel"
+                            >
+                                <h3 class="text-lg font-bold mb-2">
+                                    Pemerintahan
+                                </h3>
+                                <p>Isi Dashboard...</p>
+                            </div>
+
+                            <div
+                                class="hidden p-6 bg-gray-50 rounded-lg"
+                                id="penduduk"
+                                role="tabpanel"
+                            >
+                                <h3 class="text-lg font-bold mb-2">Penduduk</h3>
+                                <p>Isi Settings...</p>
+                            </div>
+
+                            <div
+                                class="hidden p-6 bg-gray-50 rounded-lg"
+                                id="pendidikan"
+                                role="tabpanel"
+                            >
+                                <h3 class="text-lg font-bold mb-2">
+                                    Pendidikan
+                                </h3>
+                                <p>Isi Contacts...</p>
+                            </div>
+
+                            <div
+                                class="hidden p-6 bg-gray-50 rounded-lg"
+                                id="kesehatan"
+                                role="tabpanel"
+                            >
+                                <h3 class="text-lg font-bold mb-2">
+                                    Kesehatan Masyarakat
+                                </h3>
+                                <p>Isi Contacts...</p>
+                            </div>
+
+                            <div
+                                class="hidden p-6 bg-gray-50 rounded-lg"
+                                id="keamanan"
+                                role="tabpanel"
+                            >
+                                <h3 class="text-lg font-bold mb-2">
+                                    Keamanan dan Ketertiban
+                                </h3>
+                                <p>Isi Contacts...</p>
+                            </div>
+
+                            <div
+                                class="hidden p-6 bg-gray-50 rounded-lg"
+                                id="partisipasi"
+                                role="tabpanel"
+                            >
+                                <h3 class="text-lg font-bold mb-2">
+                                    Partisipasi Masyarakat
+                                </h3>
+                                <p>Isi Contacts...</p>
+                            </div>
+
+                            <div
+                                class="hidden p-6 bg-gray-50 rounded-lg"
+                                id="lembaga"
+                                role="tabpanel"
+                            >
+                                <h3 class="text-lg font-bold mb-2">
+                                    Lembaga Kemasyarakatan
+                                </h3>
+                                <p>Isi Contacts...</p>
+                            </div>
+
+                            <div
+                                class="hidden p-6 bg-gray-50 rounded-lg"
+                                id="pemberdayaan"
+                                role="tabpanel"
+                            >
+                                <h3 class="text-lg font-bold mb-2">
+                                    Pemberdayaan dan Kesejahteraan Keluarga
+                                </h3>
+                                <p>Isi Contacts...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    </body>
+</html>
